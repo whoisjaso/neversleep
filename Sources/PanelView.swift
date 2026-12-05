@@ -113,7 +113,7 @@ struct PanelView: View {
                     .interpolation(.high)
                     .frame(width: 22, height: 22)
             }
-            Text("NEVERSLEEP")
+            Text("neversleep")
                 .font(Typeface.font(11, .medium))
                 .tracking(2.4)
                 .foregroundStyle(p.ink)
@@ -217,7 +217,7 @@ struct PanelView: View {
                     .buttonStyle(.plain)
                     .font(Typeface.font(12, .semibold))
                     .foregroundStyle(p.ink)
-                    .help(model.isOn ? "Hides this menu. The screen stays on." : "Quit Neversleep")
+                    .help(model.isOn ? "Hides this menu. The screen stays on." : "Quit neversleep")
             }
             .padding(.horizontal, 16)
         }

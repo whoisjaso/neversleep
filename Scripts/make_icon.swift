@@ -1,4 +1,4 @@
-// Draws the Neversleep app icon: one bold open eye on a bright field.
+// Draws the neversleep app icon: one bold open eye on a bright field.
 // usage: swift Scripts/make_icon.swift <out-1024.png>
 // The concept artwork is Assets/icon-source.png. This redraws it as exact
 // geometry so the mark is symmetric and centered to the pixel, on the macOS

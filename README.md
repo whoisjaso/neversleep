@@ -1,6 +1,6 @@
-<p align="center"><img src="Assets/Logo.png" width="128" alt="Neversleep"></p>
+<p align="center"><img src="Assets/Logo.png" width="128" alt="neversleep"></p>
 
-# Neversleep
+# neversleep
 
 Keeps this Mac's screen on. Always. Whatever is or isn't running.
 
@@ -32,14 +32,14 @@ Two parts, so the screen stays on even when the menu is closed.
 | Part | What it is | Job |
 |---|---|---|
 | Engine | launchd agent `com.neversleep.engine` running `caffeinate -d -i -m -s` | Holds the screen and the Mac awake. Starts at login. launchd restarts it if it dies. |
-| Menu | `Neversleep.app` (SwiftUI menu bar app) | Shows the state, flips the switch. Quitting it leaves the engine running. |
+| Menu | `neversleep.app` (SwiftUI menu bar app) | Shows the state, flips the switch. Quitting it leaves the engine running. |
 
 The panel reads the truth from macOS (the power manager's sleep assertions), not from its own memory. If it says "Held on", macOS says so too.
 
 Same controls from a terminal:
 
 ```sh
-BIN="$HOME/Applications/Neversleep.app/Contents/MacOS/Neversleep"
+BIN="$HOME/Applications/neversleep.app/Contents/MacOS/neversleep"
 "$BIN" --status
 "$BIN" --on
 "$BIN" --off
@@ -56,7 +56,7 @@ BIN="$HOME/Applications/Neversleep.app/Contents/MacOS/Neversleep"
 Needs the Xcode command line tools, nothing else. macOS 14 or newer.
 
 ```sh
-./build.sh                 # build/Neversleep.app
+./build.sh                 # build/neversleep.app
 ./Scripts/make_icon.sh     # only when the logo changes
 ```
 

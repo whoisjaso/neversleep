@@ -9,7 +9,7 @@ struct NeversleepApp: App {
             PanelView(model: model)
         } label: {
             Image(systemName: model.isOn ? "eye.fill" : "eye.slash")
-                .accessibilityLabel(model.isOn ? "Neversleep, on" : "Neversleep, off")
+                .accessibilityLabel(model.isOn ? "neversleep, on" : "neversleep, off")
         }
         .menuBarExtraStyle(.window)
     }
@@ -57,7 +57,7 @@ enum Entry {
             do { try png.write(to: URL(fileURLWithPath: args[1])) } catch { exit(1) }
             exit(0)
         default:
-            print("usage: Neversleep [--on | --off | --status | --login on|off | --snapshot <out.png> [on|off] [light|dark]]")
+            print("usage: neversleep [--on | --off | --status | --login on|off | --snapshot <out.png> [on|off] [light|dark]]")
             exit(2)
         }
     }

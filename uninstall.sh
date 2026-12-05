@@ -1,8 +1,8 @@
 #!/bin/sh
 # Turns the engine off, removes both launch agents and the installed app.
 # The screen goes back to the normal macOS sleep settings.
-DEST="$HOME/Applications/Neversleep.app"
-BIN="$DEST/Contents/MacOS/Neversleep"
+DEST="$HOME/Applications/neversleep.app"
+BIN="$DEST/Contents/MacOS/neversleep"
 if [ -x "$BIN" ]; then
   "$BIN" --off
   "$BIN" --login off
@@ -12,6 +12,6 @@ else
     rm -f "$HOME/Library/LaunchAgents/$label.plist"
   done
 fi
-pkill -x Neversleep 2>/dev/null
+pkill -x neversleep 2>/dev/null
 rm -rf "$DEST"
-echo "Neversleep removed"
+echo "neversleep removed"
