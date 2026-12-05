@@ -3,7 +3,7 @@
 # Only needed when the logo changes; the outputs are committed.
 set -e
 cd "$(dirname "$0")/.."
-WORK="${TMPDIR:-/tmp}/never-sleep-icon.$$"
+WORK="${TMPDIR:-/tmp}/neversleep-icon.$$"
 SET="$WORK/AppIcon.iconset"
 mkdir -p "$SET"
 swift Scripts/make_icon.swift "$WORK/icon-1024.png"

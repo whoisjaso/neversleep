@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleName</key>
-	<string>Never Sleep</string>
+	<string>Neversleep</string>
 	<key>CFBundleDisplayName</key>
-	<string>Never Sleep</string>
+	<string>Neversleep</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.neversleep.app</string>
 	<key>CFBundleExecutable</key>
-	<string>NeverSleep</string>
+	<string>Neversleep</string>
 	<key>CFBundleIconFile</key>
 	<string>AppIcon</string>
 	<key>CFBundlePackageType</key>

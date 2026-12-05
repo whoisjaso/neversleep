@@ -1,7 +1,7 @@
 import AppKit
 import SwiftUI
 
-struct NeverSleepApp: App {
+struct NeversleepApp: App {
     @StateObject private var model = Model()
 
     var body: some Scene {
@@ -9,7 +9,7 @@ struct NeverSleepApp: App {
             PanelView(model: model)
         } label: {
             Image(systemName: model.isOn ? "eye.fill" : "eye.slash")
-                .accessibilityLabel(model.isOn ? "Never Sleep, on" : "Never Sleep, off")
+                .accessibilityLabel(model.isOn ? "Neversleep, on" : "Neversleep, off")
         }
         .menuBarExtraStyle(.window)
     }
@@ -21,7 +21,7 @@ enum Entry {
     static func main() {
         let args = Array(CommandLine.arguments.dropFirst())
         guard let command = args.first, command.hasPrefix("--") else {
-            NeverSleepApp.main()
+            NeversleepApp.main()
             return
         }
         switch command {
@@ -57,7 +57,7 @@ enum Entry {
             do { try png.write(to: URL(fileURLWithPath: args[1])) } catch { exit(1) }
             exit(0)
         default:
-            print("usage: NeverSleep [--on | --off | --status | --login on|off | --snapshot <out.png> [on|off] [light|dark]]")
+            print("usage: Neversleep [--on | --off | --status | --login on|off | --snapshot <out.png> [on|off] [light|dark]]")
             exit(2)
         }
     }
